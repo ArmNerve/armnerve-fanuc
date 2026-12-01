@@ -6,7 +6,8 @@ streaming in a cell with its cell speed setting), jog, make point moves and run 
 controller's I/O and registers.
 
 This repository holds the release packages only (no source). Download the newest one from
-[Releases](../../releases/latest).
+[Releases](../../releases/latest). Website: [www.armnerve.com](https://www.armnerve.com) (the product, its pricing and the
+license terms).
 
 ## Who it is for
 
