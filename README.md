@@ -16,6 +16,19 @@ their integrators hand it over to (`LICENSE.txt` section 2.1). It is not offered
 European Economic Area, Northern Ireland or the United States (its territories included): do not use it on a robot or
 computer there, and do not deliver it, or a robot cell that contains it, into any of them (section 2.2).
 
+## What you need
+
+- A FANUC 6-axis robot whose controller has these software options, or a ROBOGUIDE cell with the same options (the
+  cell setup reads them from the controller and refuses one without them; on the teach pendant, FULL MENUS, then MENU,
+  STATUS, Version ID, CONFIG lists the controller's options; a missing option is ordered from FANUC):
+  - J519 Stream Motion: lets a PC send the robot a new position every few milliseconds.
+  - R912 Remote Motion Interface (RMI; "Remote Motion" in the controller's list): lets a PC give the controller
+    commands over the network.
+  - Or, in place of both, S636 External Control Package: J519 and R912 in one option.
+  - And R553 HMI Device (SNPX): lets a PC read and write the controller's I/O and registers.
+- A PC: Windows 11 22H2 or later with 8 GB of memory, about 10 GB of free disk and virtualization on in the BIOS (the
+  internet for the first installation), or Ubuntu 24.04 (x86_64). `README.txt` in the package has the details.
+
 ## Safety notices
 
 None at this time. A notice of a defect that may affect the safety of persons (`LICENSE.txt` 9.3) is put here, with the
@@ -66,7 +79,8 @@ Windows:
    boxes; Decline installs nothing. Then it installs with a progress bar: WSL (Ubuntu 24.04 with ROS 2 Jazzy) and the
    release. When WSL itself must be installed, Windows restarts once and Setup goes on after you sign in. At the end it
    starts the service, records the agreement on this PC and opens the License Manager and the Safety Console.
-3. The 14-day trial starts by itself (no trial ticket needed); put in unlock codes in the License Manager. The API is at `http://127.0.0.1:8765/`; until the
+3. The 30-day trial starts by itself, with ROBOGUIDE on this PC (no trial ticket needed); a physical robot needs a trial
+   ticket (ask support@armnerve.com) or an unlock code. Put them in in the License Manager. The API is at `http://127.0.0.1:8765/`; until the
    agreement is recorded it answers `423` `terms_required`. The same address serves a GUI example in a browser (an
    example operator screen with its source; a screen you change from it is your program). STOP, E-STOP and the
    confirmations a person answers on this PC are in the Safety Console (`SafetyConsole.exe`).
@@ -100,9 +114,10 @@ SDK and its examples are in `sdk/fanuc_stmo`.
 The base: real-time motion streaming, the controller link (the controller's I/O, numeric and position registers,
 override, extended status and coordinates), jogging, and point moves and programs. A robot code opens it for that
 physical robot, a simulator code for one PC's ROBOGUIDE controllers. No option is sold apart in this release. Joint
-streaming moves simulator (ROBOGUIDE) robots only: with a physical robot it is refused. A 14-day trial on Windows opens
-the whole base, for evaluation only (no production or commercial use on a robot or PC used on the trial); it starts
-within one year of the release's feature date. A robot or PC that an unlock code opens is used under that code, also
+streaming moves simulator (ROBOGUIDE) robots only: with a physical robot it is refused. A 30-day trial on Windows opens
+the whole base with ROBOGUIDE on this PC, for evaluation only (no production or commercial use on a robot or PC used on
+the trial); it starts within one year of the release's feature date. A physical robot on the trial needs a trial ticket,
+handed out on request: it opens physical robots for 30 days from its first use, within 250 mm/s. A robot or PC that an unlock code opens is used under that code, also
 while the trial runs (`LICENSE.txt` 3.2). Linux runs with unlock codes only. A site code
 opens the controller link only, on up to three PCs named in it, for any robot (no ARM).
 Each item includes the releases whose feature date falls within two years after its code was issued.
