@@ -81,8 +81,8 @@ Windows:
    release. When WSL itself must be installed, Windows restarts once and Setup goes on after you sign in. At the end it
    starts the service, records the agreement on this PC and opens the License Manager and the Safety Console.
 3. The 30-day trial starts by itself, with ROBOGUIDE on this PC (no trial ticket needed); a physical robot needs a trial
-   ticket (ask support@armnerve.com), a 30-day evaluation code (see "What a code opens") or an unlock code. Put them in in
-   the License Manager. The API is at `http://127.0.0.1:8765/`; until the
+   ticket, an evaluation code (to try one, see "What a code opens") or an unlock code. Put them in in the License
+   Manager. The API is at `http://127.0.0.1:8765/`; until the
    agreement is recorded it answers `423` `terms_required`. The same address serves a GUI example in a browser (an
    example operator screen with its source; a screen you change from it is your program). STOP, E-STOP and the
    confirmations a person answers on this PC are in the Safety Console (`SafetyConsole.exe`).
@@ -118,11 +118,11 @@ override, extended status and coordinates), jogging, and point moves and program
 physical robot, a simulator code for one PC's ROBOGUIDE controllers. No option is sold apart in this release. Joint
 streaming moves simulator (ROBOGUIDE) robots only: with a physical robot it is refused. A 30-day trial on Windows opens
 the whole base with ROBOGUIDE on this PC, for evaluation only (no production or commercial use on a robot or PC used on
-the trial); it starts within one year of the release's feature date. A physical robot on the trial needs a trial ticket,
-handed out on request: it opens physical robots for 30 days from its first use, within 250 mm/s. To evaluate your own
-robot at full speed before buying, create a request code in the License Manager and send it to support@armnerve.com,
-asking for a 30-day evaluation code: it opens what the request names for 30 days from the day you put it in, as an unlock
-code does, for evaluation only. A robot or PC that an unlock code opens is used under that code, also
+the trial); it starts within one year of the release's feature date. To try a physical robot, create a request code in
+the License Manager (with the robot's IP) and send it to support@armnerve.com. The answer, as the request suits, is a
+30-day evaluation code, which opens what the request names for 30 days from the day you put it in as an unlock code
+does, or a trial ticket, which opens physical robots for 30 days from its first use, within 250 mm/s. Either is for
+evaluation only. A robot or PC that an unlock code opens is used under that code, also
 while the trial runs (`LICENSE.txt` 3.2). Linux runs with unlock codes only. A site code
 opens the controller link only, on up to three PCs named in it, for any robot (no ARM).
 Each item includes the releases whose feature date falls within two years after its code was issued.
